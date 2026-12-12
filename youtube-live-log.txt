@@ -1,0 +1,160 @@
+==================================================
+ THỐNG KÊ CHUNG:
+ - Tổng số kênh đã quét: 41
+ - Số kênh đang phát Live: 9
+ - Tổng số luồng Live thu thập được: 11
+==================================================
+
+==================================================
+ BÁO CÁO QUÉT LUỒNG LIVE YOUTUBE - 2026-12-12 07:27:42
+==================================================
+
+💤 Kênh: @LasVegasBE
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @ProBilliardTV
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @AutoAddictionMedia
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @MatchroomMultiSport
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @BoxBilliardsPoolVietnam
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @qpvndigital
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+❌ Kênh: @v1championship
+   - Trạng thái: Không tìm thấy ytInitialData.
+
+💤 Kênh: @NinjaWarriorAU
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @WorldSiam_Stadium
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @52SUPERSERIES
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @PeakFighting (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: 🔴 LIVE MMA 24/7 • BRUTAL KNOCKOUTS & SUBMISSIONS! | Peak Fighting Full Events PFC 29-32
+   👉 Tiêu đề M3U (đã làm sạch): MMA • BRUTAL KNOCKOUTS & SUBMISSIONS! Peak Fighting Full Events PFC 29-32
+   🔗 Link: https://www.youtube.com/watch?v=5FOxrzVMBbA
+
+✅ Kênh: @BellatorMMA (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: The Most HEATED Rivalries 🔥 | 24/7 Live Stream
+   👉 Tiêu đề M3U (đã làm sạch): The Most HEATED Rivalries 🔥
+   🔗 Link: https://www.youtube.com/watch?v=8abIh8r3sZg
+
+💤 Kênh: @PFLMMA
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @ffvolleylivestream
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @powerliftingtv
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @BoxingMates1 (Có 3 luồng đang Live)
+   👉 Tiêu đề gốc: 🔴 WHEN GIANTS COLLIDE! 💥The Most Brutal Size Mismatches in Combat Sports
+   👉 Tiêu đề M3U (đã làm sạch): WHEN GIANTS COLLIDE! 💥The Most Brutal Size Mismatches in Combat Sports
+   🔗 Link: https://www.youtube.com/watch?v=d3n2KEIB9k0
+
+   👉 Tiêu đề gốc: 🔴 When WWE Star DESTROYED Cocky MMA Fighters - Bobby Lashley
+   👉 Tiêu đề M3U (đã làm sạch): When WWE Star DESTROYED Cocky MMA Fighters - Bobby Lashley
+   🔗 Link: https://www.youtube.com/watch?v=Yz05zU_0Rbc
+
+   👉 Tiêu đề gốc: 🔴The Japanese Bruce Lee of Kickboxing: Tenshin Nasukawa Insane Knockouts
+   👉 Tiêu đề M3U (đã làm sạch): The Japanese Bruce Lee of Kickboxing: Tenshin Nasukawa Insane Knockouts
+   🔗 Link: https://www.youtube.com/watch?v=CeI_65aLq-8
+
+💤 Kênh: @volleyballworld
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @ProBilliardTV
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+❌ Kênh: @MatchroomPool1
+   - Trạng thái: Không tìm thấy ytInitialData.
+
+💤 Kênh: @doublekisspool
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @KozoomPoolTV
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @SomersetCricket
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @ESLCS
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @FIBA3x3
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @chimsedinangaoe
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @ValorantEsports
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @iRacingOfficial
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @VBAofficial
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @garenaaovid (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: AIC 2026 SWISS STAGE DAY 8 | Garena AOV Indonesia
+   👉 Tiêu đề M3U (đã làm sạch): AIC 2026 SWISS STAGE DAY 8 Garena AOV Indonesia
+   🔗 Link: https://www.youtube.com/watch?v=1Ogqyk5kIG8
+
+💤 Kênh: @nbboficial
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @TVArenaEsport
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @DTCLVN
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @Levi97 (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: Thứ bảy máu chảy về đâu
+   👉 Tiêu đề M3U (đã làm sạch): Thứ bảy máu chảy về đâu
+   🔗 Link: https://www.youtube.com/watch?v=bFts4IOnZ1s
+
+💤 Kênh: @afc78
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+❌ Kênh: @MsbRewind
+   - Trạng thái: Không tìm thấy ytInitialData.
+
+💤 Kênh: @fcmnlop
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @pbatv (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: [하림 The미식 장인라면 PBA-LPBA 챔피언십 2026]PBA 8강 3경기 주시윤(Si-yoon JU) vs 세미 사이그너(Semih SAYGINER)
+   👉 Tiêu đề M3U (đã làm sạch): 하림 The미식 장인라면 PBA-LPBA 챔피언십 2026 PBA 8강 3경기 주시윤 Si-yoon JU vs 세미 사이그너 Semih SAYGINER
+   🔗 Link: https://www.youtube.com/watch?v=igVQpQLTU1Y
+
+✅ Kênh: @WWEVault (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: Classic WWE Intercontiental Title Matches | Bret, Rock, Austin, Michaels and MORE!
+   👉 Tiêu đề M3U (đã làm sạch): Classic WWE Intercontiental Title Matches Bret Rock Austin Michaels and MORE!
+   🔗 Link: https://www.youtube.com/watch?v=gtTnwsjvdwI
+
+✅ Kênh: @WWPTV (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: Wild Rides Wrecks and 🔥 by WWPTV
+   👉 Tiêu đề M3U (đã làm sạch): Wild Rides Wrecks and 🔥 by WWPTV
+   🔗 Link: https://www.youtube.com/watch?v=myxZjapSKCo
+
+✅ Kênh: @GPTV (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: 🔴GPTV AO VIVO 24H | VERSTAPPEN NO GTWC, CORRIDAS DE F1, WEC, IMSA,  MOTOGP E MAIS | GRANDE PRÊMIO
+   👉 Tiêu đề M3U (đã làm sạch): GPTV AO VIVO 24H VERSTAPPEN NO GTWC CORRIDAS DE F1 WEC IMSA MOTOGP E MAIS GRANDE PRÊMIO
+   🔗 Link: https://www.youtube.com/watch?v=ljcTMyK2pzE
+
+💤 Kênh: @KozoomPoolTV
+   - Trạng thái: Không có luồng Live nào đang phát.
+
